@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DayPilot</string>
+    <string name="widget_today">Today\'s tasks</string>
+    <string name="widget_next">Next task &amp; progress</string>
+    <string name="widget_focus">Focus timer</string>
+    <string name="widget_today_desc">Today\'s tasks with progress. Tick tasks off and quick-add new ones.</string>
+    <string name="widget_next_desc">Your current or next task and today\'s progress.</string>
+    <string name="widget_focus_desc">Start, pause and see your focus timer.</string>
+</resources>
